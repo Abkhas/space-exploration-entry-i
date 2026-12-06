@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- CHARTKEEPER — Atlas of the Vireo Reach.
+  Pitch: you are the chartkeeper of the MSV LONGITUDE, a lone survey skiff
+  mapping the eight uncharted systems of the Vireo Reach. Fly the chart,
+  scan each world, land the rover for samples, sell them at Anchorlight,
+  and come home with a finished atlas before your fuel and nerve run out.
+  Features: seeded procgen sector (8 named worlds, one station) · fuel
+  economy where every leg is a decision · scan sweeps that reveal resources
+  and log entries · rover surface runs with drift and grip · a discovery
+  log that changes the next move (the Tarn lane) · upgrades (tank, scanner,
+  rover grip) · a win condition: a full atlas plus 8 samples.
+  Controls: click a system to fly, SPACE scans, L lands the rover,
+  Arrow keys / A D drive it, B buys fuel, S sells samples, M back to chart.
+  Original names, art and code throughout; no network calls, no libraries. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CHARTKEEPER — Atlas of the Vireo Reach</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04060f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(1280px, 100vw, 177.78vh); height: auto; max-height: 100vh; display: block; background: #04060f; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
